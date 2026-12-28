@@ -6,19 +6,19 @@
   <rect x="0.5" y="0.5" rx="4.5" width="466" height="194" fill="#050F2C" stroke="#1b2a4e"/>
   <text class="title" x="25" y="35">Lenguajes más usados</text>
   <defs><clipPath id="bar"><rect x="0" y="0" width="417" height="8" rx="4"/></clipPath></defs>
-  <g transform="translate(25, 55)"><g clip-path="url(#bar)"><rect x="0.00" y="0" width="308.69" height="8" fill="#A97BFF"/><rect x="308.69" y="0" width="52.87" height="8" fill="#F05138"/><rect x="361.56" y="0" width="46.61" height="8" fill="#e34c26"/><rect x="408.17" y="0" width="8.83" height="8" fill="#f1e05a"/></g></g>
+  <g transform="translate(25, 55)"><g clip-path="url(#bar)"><rect x="0.00" y="0" width="308.56" height="8" fill="#A97BFF"/><rect x="308.56" y="0" width="52.85" height="8" fill="#F05138"/><rect x="361.41" y="0" width="46.77" height="8" fill="#e34c26"/><rect x="408.17" y="0" width="8.83" height="8" fill="#f1e05a"/></g></g>
   <g transform="translate(25, 80)">
     <g transform="translate(0, 0)">
       <circle cx="5" cy="6" r="5" fill="#A97BFF"/>
-      <text class="lang" x="16" y="10">Kotlin 74.03%</text>
+      <text class="lang" x="16" y="10">Kotlin 73.99%</text>
     </g>
     <g transform="translate(210, 0)">
       <circle cx="5" cy="6" r="5" fill="#F05138"/>
-      <text class="lang" x="16" y="10">Swift 12.68%</text>
+      <text class="lang" x="16" y="10">Swift 12.67%</text>
     </g>
     <g transform="translate(0, 26)">
       <circle cx="5" cy="6" r="5" fill="#e34c26"/>
-      <text class="lang" x="16" y="10">HTML 11.18%</text>
+      <text class="lang" x="16" y="10">HTML 11.22%</text>
     </g>
     <g transform="translate(210, 26)">
       <circle cx="5" cy="6" r="5" fill="#f1e05a"/>
